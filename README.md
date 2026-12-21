@@ -38,10 +38,14 @@ Este tablero responde tres preguntas concretas:
 
 ## Capturas del tablero
 ### 1. Producción y Sanidad
-img/01_produccion_y_sanidad.png
+<img width="1918" height="1078" alt="01_produccion_y_sanidad" src="https://github.com/user-attachments/assets/1ce0785d-06e3-407d-8d83-30a7ee55df74" />
+
+
 
 ### 2. Costos y Fletes
-[img/02_costos_y_fletes.png]
+<img width="1914" height="1073" alt="02_costos_y_fletes" src="https://github.com/user-attachments/assets/23ffe7f4-8c58-41cf-a978-7971de57e5aa" />
+
 
 ### 3. Ventas y Cobranzas
-[img/03_ventas_y_cobranzas.png]
+<img width="1915" height="1076" alt="03_ventas_y_cobranzas" src="https://github.com/user-attachments/assets/c760c221-e9d4-4e07-91c6-593cb93e9fbd" />
+
