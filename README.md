@@ -38,7 +38,7 @@ Este tablero responde tres preguntas concretas:
 
 ## Capturas del tablero
 ### 1. Producción y Sanidad
-[img/01_produccion_y_sanidad.png]
+img/01_produccion_y_sanidad.png
 
 ### 2. Costos y Fletes
 [img/02_costos_y_fletes.png]
