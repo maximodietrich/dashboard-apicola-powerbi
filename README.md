@@ -28,7 +28,7 @@ Este tablero responde tres preguntas concretas:
 ## Hallazgos clave y decisiones sugeridas
 1. **Escala y distancia penalizan la rentabilidad:** los campos más chicos y alejados (`Cadmeco` con 40 colmenas y 20,0% de mortandad, y `Laluisa` con 50 colmenas) presentan el peor rinde relativo y un fuerte peso del combustible sobre el costo total. Se sugiere evaluar su continuidad, agrupar recorridos o reubicar colmenas hacia campos de mayor rendimiento.
 2. **Alerta sanitaria focalizada:** `Mateo Campo` registró un 13,8% de mortandad (por encima del promedio general de 2,3%), justificando seguimiento sanitario específico.
-3. **Dilema volumen vs. precio por canal:** `Exportación Granel` mueve el grueso del volumen (63 mil kg a ~$3,6 mil/kg), mientras que `Mayorista` (~$6,7 mil/kg) y `Minorista / Directo` (~$25,4 mil/kg, impulsado por menor escala y derivados) capturan mucho más valor por kilo. La transición hacia canales minoristas conviene hacerla de forma gradual por el cambio operativo y comercial que requiere.
+3. **Dilema volumen vs. precio por canal:** `Exportación Granel` mueve el grueso del volumen (63 mil kg a aprox. $3,6 mil/kg), mientras que `Mayorista` (aprox. $6,7 mil/kg) y `Minorista / Directo` (aprox. $25,4 mil/kg, impulsado por menor escala y derivados) capturan mucho más valor por kilo. La transición hacia canales minoristas conviene hacerla de forma gradual por el cambio operativo y comercial que requiere.
 4. **Cobranzas sanas pero con foco puntual:** cerca del 94% de la facturación ya está cobrada. Los vencimientos puntuales se concentran en `Mayorista`, mientras que el mayor saldo pendiente corresponde a una operación de `Exportación Granel` ($10.701.000).
 
 ## Limitaciones y próximos pasos
